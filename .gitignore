@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secretos y configuración local
+.env
+*.key
+*.pem
+
+# Video e imágenes pesadas
+*.mp4
+*.avi
+*.mov
+*.mkv
+data/raw/
+data/output/
+
+# Modelos de IA pesados (se documenta cómo descargarlos)
+*.pt
+*.onnx
+*.weights
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
